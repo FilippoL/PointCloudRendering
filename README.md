@@ -1,3 +1,5 @@
+> This is an unmodified fork of [AlfonsoLRz/PointCloudRendering](https://github.com/AlfonsoLRz/PointCloudRendering) by Alfonso López. All the work described below is theirs; see [LICENSE](LICENSE).
+
 # Large Point Cloud Rendering   ![c++](https://img.shields.io/github/languages/top/AlfonsoLRz/PointCloudRendering) ![numpy](https://img.shields.io/badge/imgui-1.82-green.svg) ![license](https://img.shields.io/badge/license-MIT-blue.svg)
 This project is intended for fast rendering of large point clouds in OpenGL through compute shaders, providing an interface for visualizing them with a high rate of frames per second (FPS). This work is mainly based on the research of Markus Schütz, though further operations are here enabled.
 
