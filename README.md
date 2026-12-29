@@ -1,4 +1,6 @@
-# Large Point Cloud Rendering   ![c++](https://img.shields.io/github/languages/top/AlfonsoLRz/PointCloudRendering) ![numpy](https://img.shields.io/badge/imgui-1.82-green.svg) ![license](https://img.shields.io/badge/license-MIT-blue.svg)
+> This is an unmodified fork of [AlfonsoLRz/PointCloudRendering](https://github.com/AlfonsoLRz/PointCloudRendering) by Alfonso López. All the work described below is theirs; see [LICENSE](LICENSE). Upstream was last updated in March 2022.
+
+# Large Point Cloud Rendering
 This project is intended for fast rendering of large point clouds in OpenGL through compute shaders, providing an interface for visualizing them with a high rate of frames per second (FPS). This work is mainly based on the research of Markus Schütz, though further operations are here enabled.
 
 <p align="center">
@@ -31,10 +33,6 @@ ___
 </p>
 
 ___
-## Stats
-
-The following graphics reports FPS rates for point clouds of different complexity rendered in two graphic cards (Nvidia GTX 1070 and Nvidia RTX 2080 Ti).
-___
 ## TODO
 
 * Include a more refined reduction algorithm, as the neighbourhood reduction given by Morton codes is mainly driven by the precision of such values for representing close points.
@@ -49,6 +47,8 @@ ___
 `glew`
 `glfw: 3.3.0`
 `openGL: ≥ 4.5`
+
+To build, open `PointCloudRendering.sln` in Visual Studio (not verified).
 
 ___
 ### References
